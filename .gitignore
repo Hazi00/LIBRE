@@ -1,0 +1,28 @@
+# Local virtual environments
+Include/
+Lib/
+Scripts/
+share/
+pyvenv.cfg
+.venv/
+venv/
+env/
+
+# Python cache and build output
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Editor files
+.vscode/
+.idea/
+tempCodeRunnerFile.py
+
+# OS files
+Thumbs.db
+.DS_Store
